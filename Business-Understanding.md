@@ -1,14 +1,14 @@
 ## Introduction to NASDAQ
-The NASDAQ (National Association of Securities Dealers Automated Quotations) is one of the largest stock exchanges in the world and is known for its focus on technology, innovation, and growth-oriented companies. Founded in 1971, NASDAQ was the first electronic stock exchange, allowing for automated trading and providing transparency in market data.
+The NASDAQ (National Association of Securities Dealers Automated Quotations) is **one of the largest stock exchanges in the world** and is known for its **focus on technology, innovation, and growth-oriented companies.** Founded in 1971, NASDAQ was the first electronic stock exchange, allowing for automated trading and providing transparency in market data.
 
-The NASDAQ Composite index tracks over 3,000 stocks listed on the NASDAQ exchange, including prominent companies like Apple, Microsoft, Google, Amazon, and Facebook. Its focus on technology and high-growth sectors makes it a popular market for both institutional and retail investors. 
+The NASDAQ Composite index tracks **over 3,000 stocks** listed on the NASDAQ exchange, including prominent companies like Apple, Microsoft, Google, Amazon, and Facebook. Its focus on technology and high-growth sectors makes it **a popular market for both institutional and retail investors.**
 
 ## Importance of Fundamental Analysis
 To decide which companies on this exchange are worth investing in, investors perform fundamental analysis. Fundamental analysis involves evaluating a company's financial health, market position, and industry outlook to assess the value of its stock. This is done through various data sources, including:
 
-Financial Statements: Data from a company’s 10-K filings (annual reports submitted to the SEC) are critical for understanding revenue, expenses, assets, liabilities, and overall profitability.
-Industry Insights: Data from industry reports, market trends, and competitor performance provide context for how a company is positioned within its sector.
-Qualitative Factors: Insights from sources like a company’s Wikipedia page or public profiles often provide qualitative information about leadership, market strategies, and historical performance.
+- **Financial Statements:** Data from a company’s 10-K filings (annual reports submitted to the SEC) are critical for understanding revenue, expenses, assets, liabilities, and overall profitability.
+- **Industry Insights:** Data from industry reports, market trends, and competitor performance provide context for how a company is positioned within its sector.
+- **Qualitative Factors:** Insights from sources like a company’s Wikipedia page or public profiles often provide qualitative information about leadership, market strategies, and historical performance.
 
 ## Knowledge Graphs for Fundamental Analysis
 Knowledge graphs are structured representations of data that connect entities (like companies) through relationships (like acquisitions, partnerships, or rivalries). These can be dynamically built from various data sources, including SEC filings and publicly available information, and help investors visualize and analyze complex datasets more intuitively. Here’s how knowledge graphs generated from sources like SEC 10-K filings and Wikipedia can aid investors:
@@ -38,4 +38,4 @@ Consider an investor evaluating a tech company listed on NASDAQ:
 With this combined view, the investor can make a more informed decision, understanding both the company's financial health and potential future direction.
 
 ## Conclusion: Making Data-Driven Investment Decisions
-**Knowledge graphs provide a powerful tool for investors seeking to make data-driven investment decisions**. By aggregating structured financial data from sources like SEC 10-K filings with unstructured, qualitative information from Wikipedia and other public sources,** investors gain a holistic understanding of a company and its position in the market. **This multi-dimensional analysis can help in **identifying growth opportunities, assessing risks, and making informed, long-term investment decisions** in industries such as technology, healthcare, and finance, where data-driven insight is critical.
+**Knowledge graphs provide a powerful tool for investors seeking to make data-driven investment decisions**. By aggregating structured financial data from sources like SEC 10-K filings with unstructured, qualitative information from Wikipedia and other public sources, **investors gain a holistic understanding of a company and its position in the market.** This multi-dimensional analysis can help in **identifying growth opportunities, assessing risks, and making informed, long-term investment decisions** in industries such as technology, healthcare, and finance, where data-driven insight is critical.
