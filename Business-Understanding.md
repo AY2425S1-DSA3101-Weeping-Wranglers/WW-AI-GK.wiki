@@ -13,20 +13,20 @@ To decide which companies on this exchange are worth investing in, investors per
 ## Knowledge Graphs for Fundamental Analysis
 Knowledge graphs are structured representations of data that connect entities (like companies) through relationships (like acquisitions, partnerships, or rivalries). These can be dynamically built from various data sources, including SEC filings and publicly available information, and help investors visualize and analyze complex datasets more intuitively. Here’s how knowledge graphs generated from sources like SEC 10-K filings and Wikipedia can aid investors:
 
-- **Integration of Multiple Data Sources**
+- **Integration of Multiple Data Sources**:
 10-K filings provide detailed, structured financial data that is crucial for evaluating a company’s fundamentals, including its revenue, assets, liabilities, and risk factors.
 Wikipedia pages often include less formal but comprehensive descriptions of a company’s history, leadership changes, business strategy, and notable events.
 By combining these sources, knowledge graphs create a unified view, allowing investors to see both quantitative (financial) and qualitative (strategic and historical) data in a single place.
 
-- **Relationship Mapping**
+- **Relationship Mapping**:
 Inter-company relationships like mergers, acquisitions, partnerships, and key stakeholders can be visualized easily in a knowledge graph. This gives investors an understanding of how companies are connected within an industry or across industries.
 Investors can analyze competitive landscapes by seeing how companies interact and influence one another.
 
-- **Industry Analysis**
+- **Industry Analysis**:
 When looking at multiple companies, knowledge graphs can map entire industries. For instance, investors can compare companies within a sector (e.g., technology on NASDAQ) by mapping out their revenues, market share, and other critical metrics.
 This enables a macro-level view of an industry’s competitive landscape, key growth drivers, and potential disruptors.
 
-- **Sentiment and Qualitative Analysis**
+- **Sentiment and Qualitative Analysis**:
 A company's Wikipedia page or similar qualitative data sources can offer insights into public sentiment, major milestones, or leadership changes, which may not be evident from financial reports alone.
 Sentiment can be factored into models predicting stock performance, complementing financial data with broader market perception and strategic direction.
 
@@ -35,6 +35,7 @@ Consider an investor evaluating a tech company listed on NASDAQ:
 
 - From the 10-K filing: The knowledge graph might extract data showing that the company has a strong balance sheet, growing revenues, but a recent increase in debt.
 - From Wikipedia: The knowledge graph might reveal that the company is undergoing a leadership change with a new CEO who has a strong background in AI, suggesting a potential shift in strategy toward AI-driven products.
+
 With this combined view, the investor can make a more informed decision, understanding both the company's financial health and potential future direction.
 
 ## Conclusion: Making Data-Driven Investment Decisions
