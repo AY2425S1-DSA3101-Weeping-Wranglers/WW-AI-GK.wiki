@@ -67,10 +67,10 @@ Our ```SEC_10K_Filings database``` will contain a single table that stores the n
 
 # Wikipedia extraction
 
-### ## Overview
+### Overview
 In the``NER.ipyn`` notebook, while the Yahooquery library is not explicitly designed to fetch Wikipedia articles, it can still help facilitate the extraction of relevant information by providing indirect references to Wikipedia or similar sources through the financial data it retrieves.
 
-### ## Steps involved
+### Steps involved
 **1. Retrieving company information using Yahooquery**
 
 Yahooquery's primary use is to access financial data from Yahoo Finance. It allows users to create a Ticker object for a specific stock symbol or company name. By querying various attributes of the Ticker object, we can retrieve a broad range of data, such as company profiles, financial summaries, recent news, and historical stock prices. 
