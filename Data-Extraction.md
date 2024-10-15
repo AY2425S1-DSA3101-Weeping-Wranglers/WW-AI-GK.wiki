@@ -32,6 +32,7 @@ def get_filing_url(cik):
 We focused on extracting and analyzing sections of 10-K filings, particularly the "Item 1A. Risk Factors" and "Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations." We leveraged the sec-api Python package, which simplifies interaction with the SEC's data.
 ### Steps involved
 1. Setting Up the API
+
 Before extracting data, the sec-api package is installed and configured with an API key. The API key is used to access the Extractor API, which provides functionalities for text extraction from filings.
 ```
 # Install the sec-api package
@@ -45,7 +46,8 @@ from sec_api import ExtractorApi
 extractorApi = ExtractorApi(API_KEY)
 ```
 2. Extracting Specific Sections from Filings
-we focused on retrieving specific sections of the filings, such as "Risk Factors" and "Management’s Discussion and Analysis," using the Extractor API. 
+
+We focused on retrieving specific sections of the filings, such as "Risk Factors" and "Management’s Discussion and Analysis," using the Extractor API. 
 ```
 # Define the SEC filing URL (10-K form)
 filing_url = 'https://www.sec.gov/Archives/edgar/data/320193/000032019323000007/aapl-20221231.htm'
