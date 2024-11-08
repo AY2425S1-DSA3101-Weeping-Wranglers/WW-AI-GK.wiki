@@ -436,7 +436,7 @@ def generate_json_schema(json, offset = 0):
     return json
 
 ```
-Running the Pipeline and Outputting the Knowledge Graph Schema
+### Running the Pipeline and Outputting the Knowledge Graph Schema
 The following code generates the Knowledge Graph JSON schema and saves it to a file.
 
 ```
