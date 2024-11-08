@@ -1,0 +1,1 @@
+This section covers how Entity-Relationship extraction can be scaled up through implementing distributed processing architecture and optimizing algorithms
