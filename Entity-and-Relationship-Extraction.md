@@ -437,6 +437,8 @@ def generate_json_schema(json, offset = 0):
             fill_relationships(wiki_rels)
     
     return json
+
+```
 Running the Pipeline and Outputting the Knowledge Graph Schema
 The following code generates the Knowledge Graph JSON schema and saves it to a file.
 
@@ -450,6 +452,3 @@ with open('nasdaq_kg_schema.json', 'w') as f:
     json.dump(kg_json, f)
     print("Schema generated successfully!")
 ```
-
-Conclusion
-This pipeline creates a structured Knowledge Graph of NASDAQ companies, organizing entities and relationships into a JSON schema. The output schema can be used for various analyses, such as discovering competitor relationships or mapping geographic and industry distributions.
