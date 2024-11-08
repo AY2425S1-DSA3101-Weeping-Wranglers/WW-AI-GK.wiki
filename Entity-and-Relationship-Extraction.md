@@ -10,10 +10,7 @@ This section covers exploration of the extracted datasets, and the implementatio
 This pipeline aims to construct a Knowledge Graph (KG) for NASDAQ-listed companies by extracting entities and relationships from diverse sources (e.g., financial filings and public data sources like Wikipedia). It uses entity and relationship extraction to populate nodes and edges, creating a structured view of company profiles, their industries, products, geographic presence, and inter-company relationships (e.g., competitors, partners, subsidiaries).
 
 ## Pipeline Overview
-API Data Collection: Retrieve entities and relationships from documents using an API-based data extraction tool.
-Entity Extraction: Identify and classify entities (e.g., companies, products, countries) based on salience and specific type.
-Relationship Extraction: Extract relationships between entities, such as “COMPETES_WITH” or “PRODUCES.”
-JSON Schema Generation: Structure the extracted data into a JSON schema suitable for the Knowledge Graph, including entities and relationships.
+
 
 ### 1. API Data Collection
 A request is made to Diffbot's Natural Language API, which fetches the necessary data for entity and relationship extraction.
