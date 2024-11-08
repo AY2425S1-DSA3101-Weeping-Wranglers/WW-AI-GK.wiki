@@ -145,7 +145,7 @@ def create_json_schema():
 return json_schema
 ```
 
-### Entity and Relationship Node Creation Functions
+### Entity Node & Relationship Edge Creation Functions
 Each entity type (e.g., company, country) and relationship type has a dedicated function for adding structured entries to the JSON schema. The functions `city_to_country` and `country_to_continent` help to map the locations of company buildings to their respective countries and regions respectively.
 
 ```
