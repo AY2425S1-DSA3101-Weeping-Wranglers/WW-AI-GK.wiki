@@ -280,8 +280,8 @@ def create_produces_rel(c_node, pdt_node):
     return c_pdt_rel
 ```
 
-### SEC and Wikipedia Pipelines
-Entity-Relationship extraction pipelines are created for extracting Items 1 and 7 of SEC 10-K forms, as well as the Wikipedia articles of respective companies through their stock ticker codes.
+### SEC and Wikipedia ER Extraction Pipelines
+Entity-Relationship extraction pipelines are created for processing Items 1 and 7 of SEC 10-K forms, as well as the Wikipedia articles of respective companies through their stock ticker codes.
 
 ```
 def wikipedia_ner_rel_pipeline(ticker):
