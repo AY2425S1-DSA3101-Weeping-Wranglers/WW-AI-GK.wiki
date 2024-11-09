@@ -2,12 +2,67 @@ This section covers exploration of the extracted datasets, and the implementatio
 
 # Named Entity Recognition model evaluation
 We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities
-* spaCy is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It includes a variety of NLP corpora, lexical resources, and pretrained models.
-
+* NLTK is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It includes a variety of NLP corpora, lexical resources, and pretrained models.
+```
+'''
+nltk.download('punkt')
+nltk.download('punkt_tab')
+nltk.download('averaged_perceptron_tagger_eng')
+nltk.download('maxent_ne_chunker_tab')
+nltk.download('words')
+''' 
+nltk_name=[]
+nltk_label=[]
+for sent in nltk.sent_tokenize(tsla_item1):
+  for chunk in nltk.ne_chunk(nltk.pos_tag(nltk.word_tokenize(sent))):
+     if hasattr(chunk, 'label'):
+      entity_name = ' '.join(c[0] for c in chunk)
+      entity_label = chunk.label()
+      nltk_name.append(entity_name)
+      nltk_label.append(entity_label)
+      if entity_name == 'Tesla':
+        print(entity_label, entity_name)
+```
 * Spacy is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It comes with a  models pretrained model(en_core_sm) that improve accuracy for tasks like entity recognition.
-
+```
+nlp = spacy.load('en_core_web_sm')
+nlp.disable_pipe("parser")
+nlp.enable_pipe("senter")
+# load data
+doc = nlp(tsla_item1)
+Spacy_name=[]
+Spacy_label=[]
+# collect unique labels
+unique_labels = {}
+for ent in doc.ents:
+    if ent.label_ not in unique_labels.keys():
+        unique_labels[ent.label_] = []
+    unique_labels[ent.label_].append((ent.text, ent.start_char, ent.end_char))
+    Spacy_name.append(ent.text)
+    Spacy_label.append(ent.label_)
+    if ent.text == 'Tesla':
+        print(ent.text, ent.label_)
+```
 * Diffbot is a web-based, automated data extraction tool. It is primarily used for extracting structured data from unstructured web pages, such as news articles, blogs, and product listings. It can also be used to recognizing and extracting information from text.
+```
+def get_request(payload):
+  res = requests.post("https://{}/v1/?fields={}&token={}".format(HOST, FIELDS, TOKEN), json=payload)
+  ret = None
+  try:
+    ret = res.json()
+  except:
+    print("Bad response: " + res.text)
+    print(res.status_code)
+    print(res.headers)
+  return ret
 
+res = get_request({
+    "content": tsla_item1,
+    "lang": "en",
+    "format": "plain text with title",
+})
+print (res)
+```
 For this project, focusing on precision over other metrics (like recall) will ensure that entities identified are highly accurate, even if some entities are missed.
 ```
 def count(name, label):
