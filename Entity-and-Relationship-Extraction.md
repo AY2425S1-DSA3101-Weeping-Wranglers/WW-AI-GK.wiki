@@ -1,6 +1,13 @@
 This section covers exploration of the extracted datasets, and the implementation of various Named Entity Recognition (NER) and Relationship Extraction models to extract key entities and relationships respectively, with a discussion of their strengths and limitations.
 
-# NER model evaluation
+# Named Entity Recognition model evaluation
+We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities
+* spaCy is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It includes a variety of NLP corpora, lexical resources, and pretrained models.
+
+* Spacy is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It comes with a  models pretrained model(en_core_sm) that improve accuracy for tasks like entity recognition.
+
+* Diffbot is a web-based, automated data extraction tool. It is primarily used for extracting structured data from unstructured web pages, such as news articles, blogs, and product listings. It can also be used to recognizing and extracting information from text.
+
 For this project, focusing on precision over other metrics (like recall) will ensure that entities identified are highly accurate, even if some entities are missed.
 ```
 def count(name, label):
