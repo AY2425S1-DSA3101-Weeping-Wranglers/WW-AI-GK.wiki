@@ -1,9 +1,16 @@
 This section covers exploration of the extracted datasets, and the implementation of various Named Entity Recognition (NER) and Relationship Extraction models to extract key entities and relationships respectively, with a discussion of their strengths and limitations.
 
-# Named Entity Recognition model evaluation
+# Named Entity Recognition Model Evaluation
 We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities
-1. NLTK
-* NLTK is a comprehensive, open-source Python library for natural language processing (NLP) tasks. It Includes a variety of NLP corpora, lexical resources, and pretrained models.
+### 1. NLTK
+NLTK is a comprehensive, open-source Python library for natural language processing (NLP) tasks. It Includes a variety of NLP corpora, lexical resources, and pretrained models.
+* Strengths:
+Very customizable and modular, ideal for creating custom NLP workflows.
+Provides many language resources, like WordNet and Gutenberg corpus.
+* Weaknesses:
+Lack of advanced, pretrained entity recognition or relationship extraction models, requiring users to build and train custom models for specific tasks.
+
+code:
 ```
 '''
 nltk.download('punkt')
@@ -24,8 +31,17 @@ for sent in nltk.sent_tokenize(tsla_item1):
       if entity_name == 'Tesla':
         print(entity_label, entity_name)
 ```
-2. Spacy
-* Spacy is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It comes with a  models pretrained model(en_core_sm) that improve accuracy for tasks like entity recognition.
+### 2. Spacy
+Spacy is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It comes with a  models pretrained model(en_core_sm) that improve accuracy for tasks like entity recognition.
+* Strengths:
+High-speed processing and efficient memory usage.
+High accuracy out of the box, especially with its transformer-based models.
+Supports fine-tuning and custom pipelines, making it adaptable for domain-specific data.
+* Weaknesses:
+Limited to languages for which models are available.
+Some components, like fine-tuning, may require a good understanding of NLP to use effectively
+
+code:
 ```
 nlp = spacy.load('en_core_web_sm')
 nlp.disable_pipe("parser")
@@ -45,8 +61,15 @@ for ent in doc.ents:
     if ent.text == 'Tesla':
         print(ent.text, ent.label_)
 ```
-3. Diffbot
-* Diffbot is a web-based, automated data extraction tool. It is primarily used for extracting structured data from unstructured web pages, such as news articles, blogs, and product listings. It can also be used to recognizing and extracting information from text.
+### 3. Diffbot
+Diffbot is a web-based, automated data extraction tool. It is primarily used for extracting structured data from unstructured web pages, such as news articles, blogs, and product listings. It can also be used to recognizing and extracting information from text.
+* Strengths:
+No training or tuning required, making it easy to deploy quickly.
+Accurate in common entity extraction and relationship identification for general web content.
+* Weaknesses:
+Limited customization for specialized or domain-specific data, as models are not modifiable.
+
+code:
 ```
 def get_request(payload):
   res = requests.post("https://{}/v1/?fields={}&token={}".format(HOST, FIELDS, TOKEN), json=payload)
