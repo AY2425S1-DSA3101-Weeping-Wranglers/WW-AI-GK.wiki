@@ -2,7 +2,7 @@ This section covers exploration of the extracted datasets, and the implementatio
 
 # Named Entity Recognition model evaluation
 We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities
-
+1. NLTK
 * NLTK is a comprehensive, open-source Python library for natural language processing (NLP) tasks. It Includes a variety of NLP corpora, lexical resources, and pretrained models.
 ```
 '''
@@ -24,6 +24,7 @@ for sent in nltk.sent_tokenize(tsla_item1):
       if entity_name == 'Tesla':
         print(entity_label, entity_name)
 ```
+2. Spacy
 * Spacy is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It comes with a  models pretrained model(en_core_sm) that improve accuracy for tasks like entity recognition.
 ```
 nlp = spacy.load('en_core_web_sm')
@@ -44,6 +45,7 @@ for ent in doc.ents:
     if ent.text == 'Tesla':
         print(ent.text, ent.label_)
 ```
+3. Diffbot
 * Diffbot is a web-based, automated data extraction tool. It is primarily used for extracting structured data from unstructured web pages, such as news articles, blogs, and product listings. It can also be used to recognizing and extracting information from text.
 ```
 def get_request(payload):
