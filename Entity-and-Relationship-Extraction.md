@@ -2,7 +2,7 @@ This section covers exploration of the extracted datasets, and the implementatio
 
 # Named Entity Recognition model evaluation
 We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities
-* NLTK is an industrial-grade NLP library designed for fast processing and high performance, frequently used for real-world NLP applications. It includes a variety of NLP corpora, lexical resources, and pretrained models.
+* NLTK is a comprehensive, open-source Python library for natural language processing (NLP) tasks. It Includes a variety of NLP corpora, lexical resources, and pretrained models.
 ```
 '''
 nltk.download('punkt')
@@ -124,32 +124,6 @@ def highest_label(name, label):
             res[NER[i][0]]=[i,]
     return res
 ```
-## Natural Language Toolkit(NLTK)
-
-## Spacy
-
-```
-nlp = spacy.load('en_core_web_sm')
-nlp.disable_pipe("parser")
-nlp.enable_pipe("senter")
-# load data
-doc = nlp(tsla_item1)
-Spacy_name=[]
-Spacy_label=[]
-# collect unique labels
-unique_labels = {}
-for ent in doc.ents:
-    if ent.label_ not in unique_labels.keys():
-        unique_labels[ent.label_] = []
-    unique_labels[ent.label_].append((ent.text, ent.start_char, ent.end_char))
-    Spacy_name.append(ent.text)
-    Spacy_label.append(ent.label_)
-    if ent.text == 'Tesla':
-        print(ent.text, ent.label_)
-```
-
-## Diffbot
-
 # Entity-Relationship Extraction Pipeline for a NASDAQ Knowledge Graph
 This pipeline aims to construct a Knowledge Graph (KG) for NASDAQ-listed companies by extracting entities and relationships from diverse sources (e.g., financial filings and public data sources like Wikipedia). It uses entity and relationship extraction to populate nodes and edges, creating a structured view of company profiles, their industries, products, geographic presence, and inter-company relationships (e.g., competitors, partners, subsidiaries).
 
