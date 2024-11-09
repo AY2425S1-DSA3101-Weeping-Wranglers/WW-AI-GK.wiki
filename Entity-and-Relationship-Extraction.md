@@ -1,10 +1,92 @@
 This section covers exploration of the extracted datasets, and the implementation of various Named Entity Recognition (NER) and Relationship Extraction models to extract key entities and relationships respectively, with a discussion of their strengths and limitations.
 
-# Natural Language Toolkit(NLTK)
+# NER model evaluation
+For this project, focusing on precision over other metrics (like recall) will ensure that entities identified are highly accurate, even if some entities are missed.
+```
+def count(name, label):
+    name_counts = {}
+    for n, l in zip(name, label):
+        if n in name_counts:
+            name_counts[n] += 1
+        else:
+            name_counts[n] = 1
+    return name_counts
 
-# Spacy
+def transfer_dic(name, label):
+    name_label_counts = {}
+    for n, l in zip(name, label):
+        key = (n, l) 
+        if key in name_label_counts:
+            name_label_counts[key] += 1
+        else:
+            name_label_counts[key] = 1
+    return name_label_counts
 
-# Diffbot
+# output first the total appearing counts and the respective counts of each label
+def check_name(name, label, target_name):
+    if target_name not in name:
+        return "no target_name"
+    name_counts=count(name, label)
+    name_label_counts=transfer_dic(name, label)
+    print("total counts "+ str(name_counts[target_name]))
+    for i in name_label_counts:
+        if i[0]==target_name:
+            print((i[1],name_label_counts[i]))
+
+# output a dictionary containg the key of name and the label with highest appearing ratio. {name:(label,ratio)}
+def get_NER(name, label,entity = None):
+    res={}
+    name_counts=count(name, label)
+    name_label_counts=transfer_dic(name, label)
+    for i in list(set(name)):
+        for j in name_label_counts:
+            if j[0]==i:
+                ratio=name_label_counts[j]/name_counts[i]
+                if j[0] in res:
+                    if ratio>res[j[0]][1]:
+                        res[j[0]]=(j[1],ratio)
+                else:
+                    res[j[0]]=(j[1],ratio)
+    if entity != None:
+        return res.get(entity,'not found')
+    
+    return res
+
+def highest_label(name, label):
+    res={}
+    NER=get_NER(name, label)
+    for i in NER:
+        if NER[i][0] in res:
+            res[NER[i][0]].append(i)
+        else:
+            res[NER[i][0]]=[i,]
+    return res
+```
+## Natural Language Toolkit(NLTK)
+
+## Spacy
+
+```
+nlp = spacy.load('en_core_web_sm')
+nlp.disable_pipe("parser")
+nlp.enable_pipe("senter")
+# load data
+doc = nlp(tsla_item1)
+Spacy_name=[]
+Spacy_label=[]
+# collect unique labels
+unique_labels = {}
+for ent in doc.ents:
+    if ent.label_ not in unique_labels.keys():
+        unique_labels[ent.label_] = []
+    unique_labels[ent.label_].append((ent.text, ent.start_char, ent.end_char))
+    Spacy_name.append(ent.text)
+    Spacy_label.append(ent.label_)
+    if ent.text == 'Tesla':
+        print(ent.text, ent.label_)
+```
+
+## Diffbot
 
 # Entity-Relationship Extraction Pipeline for a NASDAQ Knowledge Graph
 This pipeline aims to construct a Knowledge Graph (KG) for NASDAQ-listed companies by extracting entities and relationships from diverse sources (e.g., financial filings and public data sources like Wikipedia). It uses entity and relationship extraction to populate nodes and edges, creating a structured view of company profiles, their industries, products, geographic presence, and inter-company relationships (e.g., competitors, partners, subsidiaries).
