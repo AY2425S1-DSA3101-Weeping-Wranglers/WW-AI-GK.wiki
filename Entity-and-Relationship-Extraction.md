@@ -1,7 +1,7 @@
 This section covers exploration of the extracted datasets, and the implementation of various Named Entity Recognition (NER) and Relationship Extraction models to extract key entities and relationships respectively, with a discussion of their strengths and limitations.
 
 # Named Entity Recognition Model Evaluation
-We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities
+We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities from sample of Tesla's 10-K form.
 ### 1. NLTK
 NLTK is a comprehensive, open-source Python library for natural language processing (NLP) tasks. It Includes a variety of NLP corpora, lexical resources, and pretrained models.
 * Strengths:
