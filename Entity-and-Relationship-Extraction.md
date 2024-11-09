@@ -2,6 +2,7 @@ This section covers exploration of the extracted datasets, and the implementatio
 
 # Named Entity Recognition model evaluation
 We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities
+
 * NLTK is a comprehensive, open-source Python library for natural language processing (NLP) tasks. It Includes a variety of NLP corpora, lexical resources, and pretrained models.
 ```
 '''
