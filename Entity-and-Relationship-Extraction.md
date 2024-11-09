@@ -1,7 +1,8 @@
 This section covers exploration of the extracted datasets, and the implementation of various Named Entity Recognition (NER) and Relationship Extraction models to extract key entities and relationships respectively, with a discussion of their strengths and limitations.
 
-# Named Entity Recognition Model Evaluation
-We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities from sample of Tesla's 10-K form.
+# Named Entity Recognition Model
+We evaluated the performance of three models (NLTK, spaCy, and Diffbot) in identifying entities from sample of Tesla's 10-K filling.
+## Model Deployment
 ### 1. NLTK
 NLTK is a comprehensive, open-source Python library for natural language processing (NLP) tasks. It Includes a variety of NLP corpora, lexical resources, and pretrained models.
 * Strengths:
@@ -89,7 +90,9 @@ res = get_request({
 })
 print (res)
 ```
-For this project, focusing on precision over other metrics (like recall) will ensure that entities identified are highly accurate, even if some entities are missed.
+## Model Evaluation
+In NER, Precision is considered the most crucial metric. A certain entity may appear many times in a document, so there are many possibilities for the model’s recognition of it. The precision measures the proportion of labels that the model correctly identifies out of all labels it labeled for a certain entity. 
+
 ```
 def count(name, label):
     name_counts = {}
