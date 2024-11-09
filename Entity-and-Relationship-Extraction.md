@@ -97,9 +97,8 @@ Let's take Tesla as an example：
 * In NLTK, total identifying counts 19. ('GPE', 7),('PERSON', 7),('ORGANIZATION', 5), precision = 0.368
 * In Spacy, total identifying counts 20. ('ORG', 18),('NORP', 2), precision = 0.9
 * In Diffbot, it come with built-in confidence,Tesla is identified a organization with 0.9999672 confidence
-GPE: Geopolitical
-ORG: Organization
-NORP: Nationalities, Religious, or Political Groups
+
+GPE: Geopolitical; ORG: Organization; NORP: Nationalities, Religious, or Political Groups
 
 Evaluation function code:
 ```
