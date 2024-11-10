@@ -9,3 +9,7 @@ Our approach is to use the ReFinED transformer from [This repo](https://github.c
 The sentence "England qualified for the 1970 FIFA World Cup in Mexico as reigning champions.", ReFinED predicts "England" → {national football team} and "Mexico" → {country}; while spaCy maps both "England" and "Mexico" → {GPE - country}. Using fine-grained classes, the model is able to probabilistically narrow-down the set of possible candidates for "England" leading to correct disambiguation of the entity.
 
 ### Usage
+* First we need to download the requirements
+```
+pip install -r requirments.txt
+```
