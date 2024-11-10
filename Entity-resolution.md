@@ -35,3 +35,29 @@ for span in spans:
         i += 1
 print(i)
 ```
+
+* To provide a more concrete example, we try to test the ambiguous word "Apple" and see if it correctly maps to the organization instead of the fruit.
+```
+def find_apple_entities(spans):
+    apple_related = []
+    for span in spans:
+        entity_name = span.text  
+        entity_info = span.predicted_entity 
+        if "Apple" in entity_name:
+            apple_related.append(span)
+        elif entity_info is not None and hasattr(entity_info, 'wikipedia_entity_title'):
+            if entity_info.wikipedia_entity_title and "Apple" in entity_info.wikipedia_entity_title:
+                apple_related.append(span)
+    
+    return apple_related
+
+apple_entities = find_apple_entities(spans)
+for entity in apple_entities:
+    print(entity.text, entity.predicted_entity)
+```
+The output is something like this
+```markdown
+Apple Watch Ultra Entity not linked to a knowledge base
+Apple Watch Entity(wikidata_entity_id=Q18010946, wikipedia_entity_title=Apple Watch)
+Apple Watch SE Entity(wikidata_entity_id=Q99355766, wikipedia_entity_title=Apple Watch SE)
+Apple TV Entity(wikidata_entity_id=Q270285, wikipedia_entity_title=Apple TV)
