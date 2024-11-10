@@ -13,3 +13,25 @@ The sentence "England qualified for the 1970 FIFA World Cup in Mexico as reignin
 ```
 pip install -r requirments.txt
 ```
+
+* Then we can use the model, where text = data is the full text for the document.
+```
+from refined.inference.processor import Refined
+
+text = data
+refined = Refined.from_pretrained(model_name='wikipedia_model_with_numbers',
+                                  entity_set="wikipedia")
+spans = refined.process_text(text)
+
+print(spans)
+```
+
+### Evaluation
+* There are multiple ways to evaluate the output, but we chose the most straightforward way - by checking the no. of successful links of a specific entity to Wikipedia articles
+```
+print(len(spans))
+for span in spans:
+    if isinstance(span.predicted_entity,type(spans[3].predicted_entity)): 
+        i += 1
+print(i)
+```
