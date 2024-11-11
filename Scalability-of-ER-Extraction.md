@@ -140,7 +140,7 @@ Partitioning data based on company, region, or industry to ensure that workloads
 
 Use distributed cache (e.g., Spark’s in-memory cache) to keep frequently accessed data in memory. Setting up regular garbage collection cycles would aid in cleaning up unused data and avoiding memory leaks.
 
-4.** Intermediate Data Storage**:
+4. **Intermediate Data Storage**:
 
 Finally, we can intermediate data to distributed storage (e.g., HDFS, Amazon S3) to avoid re-computation in case of node failure. This can be accomplished using a key-value store like Apache Cassandra for quick read/write of intermediate data in the pipeline.
 
