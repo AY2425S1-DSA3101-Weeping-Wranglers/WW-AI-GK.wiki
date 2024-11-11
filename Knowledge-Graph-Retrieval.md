@@ -114,10 +114,7 @@ Explore the full graph
 
 1. **Select the full graph option**
 
-## Business Use case
-Certainly! Here’s the completed business use case section, building on the example you've provided:
-
----
+------
 
 ## Business Use Case
 
