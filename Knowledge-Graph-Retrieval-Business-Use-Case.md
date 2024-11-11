@@ -1,10 +1,8 @@
-## Business Use Case
-
-### Real-Time Crisis Analytics for Investment Opportunities
+# Real-Time Crisis Analytics for Investment Opportunities
 
 Suppose there is a significant event or crisis in the **Energy Sector of the USA**—such as a policy change, environmental incident, or market disruption. You want to assess this scenario to identify potential investment opportunities with strong ROI. Using the ChatGPT-Pyvis Chatbot App, you can query the knowledge graph to quickly gather relevant data and visualize relationships, enabling you to make informed investment decisions.
 
-### Example Questions for the Chatbot:
+## Example Questions for the Chatbot:
 
 1. **Identify Key Players**:
    - **Query**: "Which companies are major players in the energy sector in the USA?"
@@ -36,12 +34,10 @@ Suppose there is a significant event or crisis in the **Energy Sector of the USA
    - **Result**: The chatbot generates a graph of companies open to partnerships, collaborations, or acquisitions.
    - **Decision Insight**: Pinpoint potential M&A opportunities or strategic partnerships to capitalize on sector consolidation.
 
-### Using These Results for Decision-Making
+## Using These Results for Decision-Making
 
 With these insights from the ChatGPT-Pyvis Chatbot App, you can:
 
 - **Develop a Crisis Response Portfolio**: Identify companies that could benefit from the crisis or emerge stronger due to resilience factors like low debt and stable supply chains.
 - **Shortlist Investment Candidates**: Based on financial stability, sector position, and competitive edge, target specific companies as short-term or long-term investment opportunities.
 - **Monitor Potential Market Changes**: Use Pyvis to visualize relationships that may be influenced by international dependencies, supply chain shifts, or policy impacts in the energy sector.
-
-By querying the knowledge graph with natural language questions, the chatbot provides actionable data in real-time, making it possible to respond quickly to market changes and capitalize on emerging opportunities. This business use case highlights the power of combining natural language processing with graph visualization for high-stakes, data-driven decision-making.
