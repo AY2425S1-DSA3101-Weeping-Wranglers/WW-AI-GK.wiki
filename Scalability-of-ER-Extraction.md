@@ -4,9 +4,9 @@ This section covers how Entity-Relationship extraction can be scaled up through 
 
 To scale up the Entity-Relationship extraction pipeline for large volumes of Enterprise Content Management (ECM) data, we need to focus on three main areas:
 
-1. Distributed Processing Architecture: Design the system to distribute workloads effectively across multiple nodes.
-2. Algorithm Optimization: Refine algorithms to reduce computation time and memory usage.
-3. Resource Management: Implement resource-efficient strategies to handle large datasets within distributed environments.
+1. **Distributed Processing Architecture**: Design the system to distribute workloads effectively across multiple nodes.
+2. **Algorithm Optimization**: Refine algorithms to reduce computation time and memory usage.
+3. **Resource Management**: Implement resource-efficient strategies to handle large datasets within distributed environments.
 
 ## Distributed Processing Architecture
 
@@ -14,22 +14,22 @@ To handle large volumes of ECM data, we can use a distributed processing framewo
 
 ### Architecture Overview
 
-1. Data Ingestion Layer:
+1. **Data Ingestion Layer**:
 
-- We can use distributed storage systems, like Hadoop Distributed File System (HDFS) or Amazon S3, for large ECM data storage.
+- We can use **distributed storage systems**, like Hadoop Distributed File System (HDFS) or Amazon S3, for large ECM data storage.
 - Data is batch loaded into the distributed processing environment to allow for parallel processing.
 
-2. Data Processing and Transformation Layer:
+2. **Data Processing and Transformation Layer**:
 
 - We next distribute entity extraction, relationship extraction, and JSON schema generation tasks across nodes.
-- Spark DataFrames can be used for handling data processing tasks efficiently within the Spark ecosystem, while Pandas can be swapped with Dask in Python if the pipeline is simpler and does not require Spark.
+- **Spark DataFrames** can be used for handling data processing tasks efficiently within the Spark ecosystem, while Pandas can be swapped with Dask in Python if the pipeline is simpler and does not require Spark.
 
-3. Pipeline Execution:
+3. **Pipeline Execution**:
 
-- Finally, we implement a message queue (e.g., Apache Kafka) to handle job coordination across worker nodes.
+- Finally, we can implement a **message queue** (e.g., Apache Kafka) to handle job coordination across worker nodes.
 - Each node independently processes a subset of documents and extracts entities and relationships, storing intermediate results in a distributed database (e.g., Apache Cassandra) for merging later.
 
-4. Data Aggregation and Storage:
+4. **Data Aggregation and Storage**:
 
 - Once extraction is complete, the final JSON schema is aggregated and saved in the Neo4j knowledge graph database.
 
@@ -76,19 +76,20 @@ relationships_df = spark.createDataFrame(relationships_rdd).cache()
 
 We propose the following methods for optimizing entity and relationship extraction algorithms.
 
-1. Batch Processing and Caching:
+1. **Batch Processing and Caching**:
 
-Batching API requests enables us to avoid redundant calls. We cache frequently used or shared data (e.g., industry classifications or geographical mappings) locally on each node to reduce retrieval time.
+**Batching API requests** enables us to avoid redundant calls. We cache frequently used or shared data (e.g., industry classifications or geographical mappings) locally on each node to reduce retrieval time.
 
-2. Salience Filtering:
+2. **Salience Filtering**:
 
-The `extract_entities` function can be optimized by filtering entities based on salience in a single pass to avoid re-iterating over the DataFrame multiple times. We currently filter for all entities with a salience greater than 0.5 to reduce processing time. This can be further optimized through the use of efficient indexing or hashing to filter entities by salience levels quickly.
+The `extract_entities` function can be optimized by filtering entities based on salience in a single pass to avoid re-iterating over the DataFrame multiple times. We currently filter for all entities with a salience greater than 0.5 to reduce processing time. This can be further optimized through the use of **efficient indexing or hashing **to filter entities by salience levels quickly.
 
-3. Efficient Data Structures:
+3. **Efficient Data Structures**:
 
-Instead of lists and dataframes, we can use more efficient data structures like NumPy arrays or dictionaries for faster processing, especially for handling entity classifications. Numba or Cython could also be used to compile parts of the Python code to machine code, reducing overhead.
+Instead of lists and dataframes, we can use more efficient data structures like **NumPy arrays or dictionaries** for faster processing, especially for handling entity classifications. **Numba or Cython** could also be used to compile parts of the Python code to machine code, reducing overhead.
 
-4. Parallelized and Distributed I/O Operations:
+4. **Parallelized and Distributed I/O Operations**:
+
 Instead of loading all data into memory, we can read and process data in chunks or streams when feasible. This can be achieved using Apache Arrow with Spark for efficient in-memory data transfer.
 
 ```
@@ -127,18 +128,19 @@ def classify_entity(entity):
 ## Resource Management and Efficiency
 In distributed environments, managing resources effectively ensures that the workload is balanced and resources are used without wastage.
 
-1. Dynamic Resource Allocation:
-We can use frameworks like YARN with Spark to dynamically allocate resources based on workload demands.Auto-scaling can be set up in cloud environments to increase or decrease the number of worker nodes based on real-time load.
+1. **Dynamic Resource Allocation**:
 
-2. Partition and Shard Data:
+We can use frameworks like **YARN with Spark** to dynamically allocate resources based on workload demands. Auto-scaling can be set up in cloud environments to increase or decrease the number of worker nodes based on real-time load.
 
-Partitioning data based on company, region, or industry to ensure that workloads are distributed evenly across nodes. For very large datasets, we can shard the data across multiple nodes based on key attributes, such as the first letter of the company name.
+2. **Partition and Shard Data**:
 
-3. Memory Management and Garbage Collection:
+Partitioning data based on company, region, or industry to ensure that workloads are distributed evenly across nodes. For very large datasets, we can **shard the data across multiple nodes based on key attributes**, such as the first letter of the company name.
+
+3. **Memory Management and Garbage Collection**:
 
 Use distributed cache (e.g., Spark’s in-memory cache) to keep frequently accessed data in memory. Setting up regular garbage collection cycles would aid in cleaning up unused data and avoiding memory leaks.
 
-4. Intermediate Data Storage
+4.** Intermediate Data Storage**:
 
 Finally, we can intermediate data to distributed storage (e.g., HDFS, Amazon S3) to avoid re-computation in case of node failure. This can be accomplished using a key-value store like Apache Cassandra for quick read/write of intermediate data in the pipeline.
 
