@@ -17,18 +17,23 @@ Querying and visualization tools simplify the exploration of complex relationshi
 
 ## Query Language
 The query engine supports **Cypher**, Neo4j’s native query language, allowing detailed, high-performance queries.
-
 ## Tools Used
 
 ### Neo4j Aura and NeoDash (For Data Analysis)
-- **Neo4j Aura**: A fully managed, cloud-hosted version of Neo4j. Neo4j Aura offers high availability and secure, scalable infrastructure for running graph databases. It enables Cypher queries to run seamlessly in the cloud without managing servers, making it easy to leverage graph capabilities at scale. AuraDB automatically creates indexes on frequently queried properties, which can be confirmed or further customized to improve query performance.
 
-- **NeoDash**: A dashboard builder tool specifically designed for Neo4j data. NeoDash provides customizable dashboards and interactive visualizations, allowing users to explore graph data intuitively. Users can define custom views, apply filters, and save visualizations to create insightful presentations of the knowledge graph.
+- **Neo4j Aura**: A fully managed, cloud-hosted version of Neo4j, offering high availability and a secure, scalable infrastructure for running graph databases. It allows Cypher queries to be executed seamlessly in the cloud without server management. AuraDB also automatically creates indexes on frequently queried properties, which can be customized to further improve query performance.
+
+- **NeoDash**: A dashboard-building tool specifically designed for Neo4j data, providing customizable dashboards and interactive visualizations. NeoDash enables users to explore graph data intuitively by defining custom views, applying filters, and saving visualizations to create detailed presentations of the knowledge graph.
+
+**Use case**: Ideal for Cypher-proficient users who want to build customized dashboards for tracking, monitoring, and in-depth data analysis. It supports regular use and specialized insights for advanced data-driven tasks.
 
 ### ChatGPT-Pyvis Chatbot App (For Business Analytics)
-- **ChatGPT for Cypher Query Generation**: This chatbot, powered by ChatGPT, enables users to input queries in natural language, which it translates into Cypher for querying the knowledge graph. The chatbot app allows users unfamiliar with Cypher to interact with the knowledge graph conversationally, generating complex queries on demand.
-  
-- **Pyvis for Visualization**: Within the same ChatGPT-powered app, Pyvis is used to render interactive network visualizations of the data retrieved from the knowledge graph. This allows users to visually explore relationships between entities, making it easier to identify patterns and analyze connections in a dynamic, user-friendly format.
+
+- **ChatGPT for Cypher Query Generation**: A chatbot, powered by ChatGPT, that interprets natural language queries and translates them into Cypher, enabling users to interact with the knowledge graph conversationally. This app is beneficial for users unfamiliar with Cypher, as it simplifies complex query generation based on human questions.
+
+- **Pyvis for Visualization**: Within the same chatbot app, Pyvis generates interactive network visualizations of the retrieved data, making it easy to visually explore entity relationships and patterns. This setup provides a user-friendly format for analyzing connections within the knowledge graph.
+
+**Use case**: Ideal for users with limited Cypher knowledge, allowing them to explore, learn, and retrieve insights from the knowledge graph through natural language queries. The chatbot provides generalized, visually interactive results that are accessible and easy to interpret.
 
 ## Getting Started with Cypher Queries on Neo4j Aura and NeoDash
 
