@@ -1,7 +1,3 @@
-Certainly! Here’s the revised writeup following the specified structure, integrating both the Neo4j Aura with NeoDash and the ChatGPT-Pyvis Chatbot App.
-
----
-
 # Knowledge Graph Querying and Visualization Engine
 
 ## Overview
