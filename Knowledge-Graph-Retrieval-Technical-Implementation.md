@@ -1,7 +1,3 @@
-Here’s a structured workflow based on the processes for both the **GPT Chatbot Cypher Query Engine** and the **Pyvis Visualization Engine**:
-
----
-
 # Workflow of GPT Chatbot Cypher Query Engine
 
 1. **Generate Sample Questions and Corresponding Cypher Queries**  
