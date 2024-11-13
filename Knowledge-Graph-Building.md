@@ -8,12 +8,12 @@ This page provides an overview of the objectives and design principles behind co
 - Ensure scalability and reliability to support large volumes of data.
 - Design a structure that reflects complex relationships and enables advanced querying.
 
-## Structure and Requirements
+## Graph Data Model
 The knowledge graph will represent a robust model of the ECM data, including:
 - **Nodes**: Representing entities (Company,Country,Industry,Region,Sector).
 - **Edges**: Defining relationships between entities ("COMPETES_WITH","HEADQUARTERS_IN","IS_IN" ,"IS_INVOLVED_IN", "OPERATES_IN","PART_OF","SUBSIDIARY_OF","SUPPLIES_TO").
 
-![Graph Data Model](https://drive.google.com/file/d/10Mf0haBIn14sozXwsV0IRDaZ6w0e-PlB/view?usp=sharing)
+<img src="https://github.com/AY2425S1-DSA3101-Weeping-Wranglers/WW-AI-GK/blob/main/misc/AIKG-Graph-Data-Model.png" width="800">
 
 ### Node Definitions
 
@@ -94,10 +94,9 @@ Constraints in Neo4j help ensure data integrity by enforcing rules that the data
      ```
 ## Semantic Indexes
 
-## **Vector Indexes**
+### **Vector Indexes**
 A **vector index** is a powerful tool used to facilitate **similarity-based searches** in a graph database. By leveraging the vector representations (embeddings) of nodes, a vector index allows us to find nodes that are semantically similar to a given input. This is particularly useful for matching entities that have similar descriptions or context, even if they don’t share exact keywords or attributes.
 
-### **How It Works**
 In a vector index, each node can have a vector property that encodes its descriptive information. For example, an industry node could have an embedding (a vector) that represents the textual description of that industry. By creating a vector index on this property, the system can efficiently perform similarity searches, allowing us to query for other nodes that are semantically close to the given description.
 
 - **Example Query**:
@@ -109,9 +108,28 @@ FOR (i:Industry)
 ON i.embedding
 OPTIONS { indexConfig: {
     `vector.quantization.enabled`: false
-}}'''
+}}
+```
 
-# Data Used
+# Data Sources
+In this section, we list our data sources and how they were used for the knowledge graph.
+
+1. [UN Stats](https://unstats.un.org/unsd/methodology/m49/overview/)
+   - Region Nodes (m49, name)
+   - Country Nodes (iso3, iso2, name)
+   - IS_IN Relationships
+2. [Country Aliases](https://www.kaggle.com/datasets/wbdill/country-aliaseslist-of-alternative-country-names)
+   - aliases property for Country Nodes
+3. [Corporate Tax Rates](https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2023/)
+   - corporate_tax_rate property for Country Nodes
+4. [World Bank Open Data](https://data.worldbank.org/)
+   - gdp, population, pv properties for Country nodes
+5. [Global Industry Classification Standards](https://github.com/bautheac/GICS)
+   - Sector Nodes (gics, name)
+   - Industry Nodes (gics, name, description)
+   - PART_OF Relationships
+6. Extracted data from [SEC 10-K Filings](https://sec-api.io/resources/extract-textual-data-from-edgar-10-k-filings-using-python)
+   - Country Nodes, all their properties and relationships.
 
 
 #  Graph Construction and Fact-Checking Process
