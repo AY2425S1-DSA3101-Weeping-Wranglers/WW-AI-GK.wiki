@@ -92,6 +92,7 @@ RETURN c
 MATCH (s:Sector)<-[:PART_OF]-(i:Industry {name: 'Renewable Energy'}) 
 RETURN s
 ```
+<img src="https://github.com/AY2425S1-DSA3101-Weeping-Wranglers/WW-AI-GK/blob/main/misc/neodash_dashboard.png" width="800">
 
 ## Example Workflow in the ChatGPT-Pyvis Chatbot App
 
