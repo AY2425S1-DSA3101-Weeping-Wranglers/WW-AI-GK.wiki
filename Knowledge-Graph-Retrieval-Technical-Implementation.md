@@ -36,3 +36,32 @@
 
 5. **Display Visualization in Chatbot Interface Using an iFrame Component**  
    - Load the HTML file within the chatbot’s interface using an iFrame component in Streamlit. This allows users to interact with the visualization separately from the main conversation, providing a rich, engaging experience for exploring query results. 
+
+---
+# Technical Note for Chatbot-pyvis
+
+## How to run:
+1. import into .env files these variable
+```env
+NEO4J_URI= <URI to NEO4J db>
+NEO4J_USERNAME= <USERNAME>
+NEO4J_PASSWORD= <PASSWORD>
+
+OPENAI_KEY= <OPENAI_KEY>
+```
+
+2. `docker build -t chatbot .` 
+    > If error, check if docker deamon has been started.
+3. `docker run -d -p 8501:8501 --name chatbot-container chatbot`
+4. Access the chatbot at port 8501 of localhost: 'http://localhost:8501/'
+
+## Customisation
+
+1. Adjust behaviour and scope and personality in `src/train_cypher.py`
+2. Add examples queries to `src/train_utils.py`
+
+## Future Improvements
+
+1. Use langchain to implement LogicalAgent to fix limitaiton of not able to queries multiple level.
+2. Improve performance on large scale graph
+3. Add semantics queries.
