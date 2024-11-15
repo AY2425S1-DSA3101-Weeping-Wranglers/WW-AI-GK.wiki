@@ -37,5 +37,26 @@ by [simonw](https://github.com/simonw), Feb 7, 2023
 1. [**Text Analysis Operations using NLTK**](https://www.kaggle.com/code/stieranka/text-analysis-operations-using-nltk)   
 by [MAREK](https://www.kaggle.com/stieranka), 2018
 
-1. [**Keyword Extraction process in Python with Natural Language Processing(NLP)**](https://towardsdatascience.com/keyword-extraction-process-in-python-with-natural-language-processing-nlp-d769a9069d5c)   
+2. [**Spacy in python**](https://spacy.io)
+
+3. [**spaCy: Industrial-strength NLP**](https://github.com/explosion/spaCy)   
+by [Explosion](https://github.com/explosion)
+
+4. [**Diffbot**](https://www.diffbot.com/pricing/)
+
+5. [**Hugginface Finbert**](https://huggingface.co/ProsusAI/finbert)
+
+6. [**Keyword Extraction process in Python with Natural Language Processing(NLP)**](https://towardsdatascience.com/keyword-extraction-process-in-python-with-natural-language-processing-nlp-d769a9069d5c)   
 by [Manmohan Singh](https://medium.com/@ManmohanS?source=post_page---byline--d769a9069d5c--------------------------------), Feb 4 2021
+
+7. [**Enhancing Entity Linking and Disambiguation**](https://medium.com/@EleventhHourEnthusiast/enhancing-entity-linking-and-disambiguation-39db28b02456)   
+by [Eleventh Hour Enthusiast](https://medium.com/@EleventhHourEnthusiast?source=post_page---byline--39db28b02456--------------------------------), Jul 5, 2024
+
+8. [**Named Entity Disambiguation Boosted with Knowledge Graphs**](https://towardsdatascience.com/named-entity-disambiguation-boosted-with-knowledge-graphs-4a93a94381ef)   
+by [Brian Lin](https://medium.com/@brian0628?source=post_page---byline--4a93a94381ef--------------------------------), Dec 18, 2019
+
+9. [**Extracting locations from text using Python**](https://www.geeksforgeeks.org/extracting-locations-from-text-using-python/)   
+by [manjeet_04](https://www.geeksforgeeks.org/user/manjeet_04/contributions/?itm_source=geeksforgeeks&itm_medium=article_author&itm_campaign=auth_user), Jun 21, 2022
+
+10. [**Uploading JSON data to Neo4j**](https://medium.com/@_jalakoo_/uploading-json-data-to-neo4j-afa4ce5508e9#:~:text=There%20are%203%20main%20parts%20to)   
+by [Jason Koo](https://medium.com/@_jalakoo_?source=post_page---byline--afa4ce5508e9--------------------------------), Dec 15, 2023
