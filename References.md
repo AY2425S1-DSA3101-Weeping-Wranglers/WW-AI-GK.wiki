@@ -43,45 +43,45 @@ by [simonw](https://github.com/simonw), Feb 7, 2023
 
 ### 10-K URL
 1. [**ADVANCED MICRO DEVICES INC**](https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm), 2024  
-2. [**ANALOG DEVICES INC**](https://www.sec.gov/Archives/edgar/data/6281/000000628123000043/adi-20231230.htm), 2023  
-3. [**APPLIED MATERIALS INC /DE**](https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm), 2023  
-4. [**AUTOMATIC DATA PROCESSING INC**](https://www.sec.gov/Archives/edgar/data/8670/000000867023000024/adp-20240630.htm), 2024  
-5. [**LAM RESEARCH CORP**](https://www.sec.gov/Archives/edgar/data/707549/000070754924000014/lrcx-20240630.htm), 2024  
-6. [**MICRON TECHNOLOGY INC**](https://www.sec.gov/Archives/edgar/data/723125/000072312524000054/mu-20230831.htm), 2023  
-7. [**CINTAS CORP**](https://www.sec.gov/Archives/edgar/data/723254/000072325424000036/ctas-20240531.htm), 2024  
-8. [**COMCAST CORP**](https://www.sec.gov/Archives/edgar/data/1166691/000116669124000011/cmcsa-20231231.htm), 2024  
-9. [**HONEYWELL INTERNATIONAL INC**](https://www.sec.gov/Archives/edgar/data/773840/000077384024000014/hon-20231231.htm), 2024  
-10. [**MICROSOFT CORP**](https://www.sec.gov/Archives/edgar/data/789019/000156459023010873/msft-20240630.htm), 2024  
-11. [**ADOBE INC**](https://www.sec.gov/Archives/edgar/data/796343/000079634323000060/adbe-20231201.htm), 2024  
-12. [**QUALCOMM INC/DE**](https://www.sec.gov/Archives/edgar/data/804328/000080432823000040/qcom-20230924.htm), 2023  
-13. [**STARBUCKS CORP**](https://www.sec.gov/Archives/edgar/data/829224/000082922423000058/sbux-20231001.htm), 2023  
-14. [**T-Mobile US, Inc.**](https://www.sec.gov/Archives/edgar/data/1283699/000128369924000001/tmus-20231231.htm), 2024  
-15. [**CISCO SYSTEMS, INC.**](https://www.sec.gov/Archives/edgar/data/858877/000085887724000017/csco-20240727.htm), 2024
-15. [**Tesla, Inc.**](https://www.sec.gov/Archives/edgar/data/1318605/000131860524000039/tsla-20231231.htm), 2024  
-16. [**REGENERON PHARMACEUTICALS, INC.**](https://www.sec.gov/Archives/edgar/data/872589/000087258924000021/regn-20231231.htm), 2024  
-17. [**Meta Platforms, Inc.**](https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/meta-20231231.htm), 2024  
-18. [**Palo Alto Networks Inc**](https://www.sec.gov/Archives/edgar/data/1327567/000132756724000029/panw-20240731.htm), 2024  
-19. [**VERTEX PHARMACEUTICALS INC / MA**](https://www.sec.gov/Archives/edgar/data/875320/000087532024000067/vrtx-20231231.htm), 2024  
-20. [**GILEAD SCIENCES, INC.**](https://www.sec.gov/Archives/edgar/data/882095/000088209524000072/gild-20231231.htm), 2024  
-21. [**INTEL CORP**](https://www.sec.gov/Archives/edgar/data/50863/000005086324000011/intc-20231231.htm), 2024  
-22. [**INTUIT INC.**](https://www.sec.gov/Archives/edgar/data/896878/000089687824000039/intu-20240731.htm), 2024  
-23. [**COSTCO WHOLESALE CORP /NEW**](https://www.sec.gov/Archives/edgar/data/909832/000090983224000032/cost-20230903.htm), 2023  
-24. [**PEPSICO INC**](https://www.sec.gov/Archives/edgar/data/77476/000007747624000008/pep-20231230.htm), 2024  
-25. [**AMAZON COM INC**](https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm), 2024  
-26. [**Alphabet Inc.**](https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm), 2024  
-27. [**Alphabet Inc.**](https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/googl-20231231.htm), 2024  
-28. [**TEXAS INSTRUMENTS INC**](https://www.sec.gov/Archives/edgar/data/97476/000009747624000017/txn-20231231.htm), 2024  
-29. [**INTUITIVE SURGICAL INC**](https://www.sec.gov/Archives/edgar/data/1035267/000103526724000006/isrg-20231231.htm), 2024  
-30. [**LINDE PLC**](https://www.sec.gov/Archives/edgar/data/1707925/000160982420204247/lini-20231231.htm), 2024  
-31. [**Broadcom Inc.**](https://www.sec.gov/Archives/edgar/data/1730168/0001730168202400005/avgo-20231231.htm), 2023  
-32. [**NVIDIA CORP**](https://www.sec.gov/Archives/edgar/data/1045861/000104586124000055/nvda-20231231.htm), 2024  
-33. [**NETFLIX INC**](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000011/nflx-20231231.htm), 2024  
-34. [**AMGEN INC**](https://www.sec.gov/Archives/edgar/data/318154/000031815424000014/amgn-20231231.htm), 2024  
-35. [**KLA CORP**](https://www.sec.gov/Archives/edgar/data/319201/000031920124000026/klac-20240630.htm), 2024  
-36. [**Apple Inc.**](https://www.sec.gov/Archives/edgar/data/320193/000032019324000090/aapl-20230930.htm), 2024  
-37. [**Booking Holdings Inc.**](https://www.sec.gov/Archives/edgar/data/1075531/000107553124000034/bkyg-20231231.htm), 2024  
-38. [**MERCADOLIBRE INC**](https://www.sec.gov/Archives/edgar/data/1099590/000109959024000017/meli-20231231.htm), 2024  
-39. [**Mondelez International, Inc.**](https://www.sec.gov/Archives/edgar/data/1103982/000110398224000091/mdlz-20231231.htm), 2024  
+1. [**ANALOG DEVICES INC**](https://www.sec.gov/Archives/edgar/data/6281/000000628123000203/adi-20231028.htm), 2023  
+1. [**APPLIED MATERIALS INC /DE**](https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm), 2023  
+1. [**AUTOMATIC DATA PROCESSING INC**](https://www.sec.gov/Archives/edgar/data/8670/000000867024000024/adp-20240630.htm), 2024  
+1. [**LAM RESEARCH CORP**](https://www.sec.gov/Archives/edgar/data/707549/000070754924000106/lrcx-20240630.htm), 2024  
+1. [**MICRON TECHNOLOGY INC**](https://www.sec.gov/Archives/edgar/data/723125/000072312523000054/mu-20230831.htm), 2023  
+1. [**CINTAS CORP**](https://www.sec.gov/Archives/edgar/data/723254/000072325424000036/ctas-20240531.htm), 2024  
+1. [**COMCAST CORP**](https://www.sec.gov/Archives/edgar/data/1166691/000116669124000011/cmcsa-20231231.htm), 2024  
+1. [**HONEYWELL INTERNATIONAL INC**](https://www.sec.gov/Archives/edgar/data/773840/000077384024000014/hon-20231231.htm), 2024  
+1. [**MICROSOFT CORP**](https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm), 2024  
+1. [**ADOBE INC.**](https://www.sec.gov/Archives/edgar/data/796343/000079634324000006/adbe-20231201.htm), 2024  
+1. [**QUALCOMM INC/DE**](https://www.sec.gov/Archives/edgar/data/804328/000080432823000055/qcom-20230924.htm), 2023  
+1. [**STARBUCKS CORP**](https://www.sec.gov/Archives/edgar/data/829224/000082922423000058/sbux-20231001.htm), 2023  
+1. [**T-Mobile US, Inc.**](https://www.sec.gov/Archives/edgar/data/1283699/000128369924000008/tmus-20231231.htm), 2024  
+1. [**CISCO SYSTEMS, INC.**](https://www.sec.gov/Archives/edgar/data/858877/000085887724000017/csco-20240727.htm), 2024  
+1. [**Tesla, Inc.**](https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm), 2024  
+1. [**REGENERON PHARMACEUTICALS, INC.**](https://www.sec.gov/Archives/edgar/data/872589/000180422024000009/regn-20231231.htm), 2024  
+1. [**Meta Platforms, Inc.**](https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/meta-20231231.htm), 2024  
+1. [**Palo Alto Networks Inc**](https://www.sec.gov/Archives/edgar/data/1327567/000132756724000029/panw-20240731.htm), 2024  
+1. [**VERTEX PHARMACEUTICALS INC / MA**](https://www.sec.gov/Archives/edgar/data/875320/000087532024000062/vrtx-20231231.htm), 2024  
+1. [**GILEAD SCIENCES, INC.**](https://www.sec.gov/Archives/edgar/data/882095/000088209524000007/gild-20231231.htm), 2024  
+1. [**INTEL CORP**](https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm), 2024  
+1. [**INTUIT INC.**](https://www.sec.gov/Archives/edgar/data/896878/000089687824000039/intu-20240731.htm), 2024  
+1. [**COSTCO WHOLESALE CORP /NEW**](https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/cost-20230903.htm), 2023  
+1. [**PEPSICO INC**](https://www.sec.gov/Archives/edgar/data/77476/000007747624000008/pep-20231230.htm), 2024  
+1. [**AMAZON COM INC**](https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm), 2024  
+1. [**Alphabet Inc.**](https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm), 2024  
+1. [**Alphabet Inc.**](https://www.sec.gov/Archives/edgar/data/1652044/000165204424000022/goog-20231231.htm), 2024  
+1. [**TEXAS INSTRUMENTS INC**](https://www.sec.gov/Archives/edgar/data/97476/000009747624000007/txn-20231231.htm), 2024  
+1. [**INTUITIVE SURGICAL INC**](https://www.sec.gov/Archives/edgar/data/1035267/000103526724000021/isrg-20231231.htm), 2024  
+1. [**LINDE PLC**](https://www.sec.gov/Archives/edgar/data/1707925/000162828024007424/lin-20231231.htm), 2024  
+1. [**Broadcom Inc.**](https://www.sec.gov/Archives/edgar/data/1730168/000173016823000096/avgo-20231029.htm), 2023  
+1. [**NVIDIA CORP**](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm), 2024  
+1. [**NETFLIX INC**](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/nflx-20231231.htm), 2024  
+1. [**AMGEN INC**](https://www.sec.gov/Archives/edgar/data/318154/000031815424000011/amgn-20231231.htm), 2024  
+1. [**KLA CORP**](https://www.sec.gov/Archives/edgar/data/319201/000031920124000021/klac-20240630.htm), 2024  
+1. [**Apple Inc.**](https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm), 2023  
+1. [**Booking Holdings Inc.**](https://www.sec.gov/Archives/edgar/data/1075531/000107553124000014/bkng-20231231.htm), 2024  
+1. [**MERCADOLIBRE INC**](https://www.sec.gov/Archives/edgar/data/1099590/000109959024000008/meli-20231231.htm), 2024  
+1. [**Mondelez International, Inc.**](https://www.sec.gov/Archives/edgar/data/1103982/000110398224000019/mdlz-20231231.htm), 2024  
 
 *** 
 ## Data processing
