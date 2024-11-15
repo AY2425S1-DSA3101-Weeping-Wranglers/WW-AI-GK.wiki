@@ -116,3 +116,8 @@ Normal use case:
 Explore the full graph
 
 1. **Select the full graph option**
+
+--
+# References:
+
+1. [Graph based ChatBot with neo4j, GPT-4 & Streamlit](https://medium.com/@rahulsmtauti/graph-based-chatbot-with-neo4j-gpt-4-streamlit-7dcdb50fc54a)
