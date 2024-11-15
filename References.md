@@ -60,3 +60,9 @@ by [manjeet_04](https://www.geeksforgeeks.org/user/manjeet_04/contributions/?itm
 
 10. [**Uploading JSON data to Neo4j**](https://medium.com/@_jalakoo_/uploading-json-data-to-neo4j-afa4ce5508e9#:~:text=There%20are%203%20main%20parts%20to)   
 by [Jason Koo](https://medium.com/@_jalakoo_?source=post_page---byline--afa4ce5508e9--------------------------------), Dec 15, 2023
+
+11. [**EENTITY RESOLUTION: USE OF LOCALITY SENSITIVE HASHING & MACHINE LEARNING BASED APPROACHES**](https://github.com/Amiset/Entity-Resolution/tree/main)   
+by [Amit](https://github.com/Amiset), 2021
+
+12. [**Graph Data Science Use Cases: Entity Resolution**](https://neo4j.com/blog/graph-data-science-use-cases-entity-resolution/#:~:text=A%20graph%20data%20model%20for%20entity)   
+by [Zach Blumenfeld and Jaimie Chung](https://neo4j.com/blog/contributor/zach-blumenfeld-and-jaimie-chung/), Feb 14, 2022
