@@ -72,6 +72,7 @@ by [simonw](https://github.com/simonw), Feb 7, 2023
 38. [**MERCADOLIBRE INC**](https://www.sec.gov/Archives/edgar/data/1099590/000109959024000017/meli-20231231.htm), 2024  
 39. [**Mondelez International, Inc.**](https://www.sec.gov/Archives/edgar/data/1103982/000110398224000091/mdlz-20231231.htm), 2024  
 
+*** 
 ## Data processing
 1. [**Text Analysis Operations using NLTK**](https://www.kaggle.com/code/stieranka/text-analysis-operations-using-nltk)   
 by [MAREK](https://www.kaggle.com/stieranka), 2018
