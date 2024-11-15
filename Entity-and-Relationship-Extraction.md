@@ -605,3 +605,21 @@ with open('nasdaq_kg_schema.json', 'w') as f:
     json.dump(kg_json, f)
     print("Schema generated successfully!")
 ```
+## Running the Pipeline
+1. On your computer, launch Command Prompt and run the following command:
+```
+docker run -t -i ghcr.io/ardentaegis17/main-a-er-extraction:latest
+```
+
+2. When prompted, enter your Diffbot API key. The schema will be generated - this takes around 30 minutes.
+3. Once complete, run the following command to obtain the container ID holding the output JSON file:
+
+```
+docker ps -q -l
+```
+4. Copy the output JSON file from the container to your computer's desktop with the following command:
+```
+docker cp [CONTAINER_ID]:/app/nasdaq_kg_schema.json C:\Users\[USERNAME]\Desktop
+```
+
+5. View extracted entities and relationships!
