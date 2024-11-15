@@ -122,3 +122,4 @@ Explore the full graph
 
 1. [Graph based ChatBot with neo4j, GPT-4 & Streamlit](https://medium.com/@rahulsmtauti/graph-based-chatbot-with-neo4j-gpt-4-streamlit-7dcdb50fc54a)
 2. [NeoDash User Guide](https://neo4j.com/labs/neodash/2.1/user-guide/)
+3. [Pyvis Documentation](https://pyvis.readthedocs.io/en/latest/)
