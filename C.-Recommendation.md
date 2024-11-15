@@ -22,7 +22,24 @@ Build a robust, scalable and consistent knowledge graph that can answer importan
 ### Details
 First, we design a graph data model representing the concepts and relationships and load the extracted entities and relations into a JSON schema to organize them in a structured format. Then we ensure that the node and relationship labels adhere strictly to the graph data model. Lastly, we ensure data integrity using schema constraints
 ### Optional
-We ensured entity Disambiguation using semantic indexes. This allows the graph to recognize 
+We ensured entity disambiguation using semantic indexes. This allows the graph to recognize different inputs regardless of its different names. For example, 'United States' has aliases like 'America' and 'USA’. By doing this, we can accurately and efficiently match entities in various contexts.
+
+## Fourth step
+### Objective
+Consistency checking for relationships in our graph.
+### Details
+When we add a new node to our graph, we need to make sure that it is consistent with our existing graph. For example, if A and B are allies, B and C are allies, then we can safely say that A and C are allies. To achieve this, we use GFC mining algorithm, this ensures that only robust patterns are used for validation.
+
+## Miscellaneous
+Everything in this part is optional, they make our project better.
+### Scaling up ER Extraction Pipeline
+If we have large amount of data, we split the data into multiple places e.g. Amazon S3, then we can use a computer to process them at the same time (Spark DataFrame API does the trick). When we want to extract data, instead of extracting one by one, we extract multiple at the same time. We also record the frequent requests so we can output them directly instead of extracting the same information again. When there is more data to process, we allocate more resources, and vice versa. This can be easily done using Spark API with YARN.
+### Knowledge Graph retrieval and visualization
+To achieve this, we use NeoDash. This is a powerful tool for exploring complex relationships driven by Cypher queries. With this tool, we can analyze our data in one unified view of plots. It also allows us to rapidly analyze post-batch updates, enabling quick identification of key changes.
+### Chatbot
+Our chatbot leverages OpenAI's ChatGPT and pyvis and interpret natural language inputs, convert them into Cypher queries, and display the results in tables and customized graph. This is helpful to amateurs who are not familiar with cypher language or Neo4j.
+
+
 
 
 
