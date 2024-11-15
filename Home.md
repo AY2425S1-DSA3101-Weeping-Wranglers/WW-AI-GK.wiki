@@ -1,2 +1,1 @@
-Welcome to the WW-AI-GK wiki!
-Please start by reading through the first page article, then navigating to the sections which interest you.
+Welcome to the WW-AI-GK wiki! Here you can find more information on our overall project workflow and technical implementation of the various component modules, together with the overall insights gained, lessons learned, and thoughtful reflections. For newcomers, this wiki is best read in sequential order.
