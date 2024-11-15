@@ -94,13 +94,40 @@ Constraints in Neo4j help ensure data integrity by enforcing rules that the data
      ```
 ## Semantic Indexes
 
+### **Full-Text Indexes**
+**Full-text indexes** allow our graph to recognise entities regardless of the specific term used. For example, 'United States' has aliases like 'America' and 'USA’ and 'Microsoft' might appear as 'Microsoft Corp,'. Recognising these aliases and maintaining these indexes allow us to accurately and efficiently match entities in various contexts.
+
+The following Cypher query demonstrates the creation of a full-text index for the `aliases` property on `Country` nodes:
+
+```cypher
+CREATE FULLTEXT INDEX country_aliases_index IF NOT EXISTS
+FOR (c:Country) ON EACH [c.aliases]
+```
+
+The following Cypher query demonstrates how this full-text index can be used to retrieve the correct `Country` Nodes:
+```cypher
+CALL db.index.fulltext.queryNodes('country_aliases_index', $country_name)
+    YIELD node AS country, score AS country_score
+WHERE country_score > 1
+RETURN country.iso3 AS iso3;
+```
+
 ### **Vector Indexes**
-A **vector index** is a powerful tool used to facilitate **similarity-based searches** in a graph database. By leveraging the vector representations (embeddings) of nodes, a vector index allows us to find nodes that are semantically similar to a given input. This is particularly useful for matching entities that have similar descriptions or context, even if they don’t share exact keywords or attributes.
+A **vector index** is a powerful tool used to facilitate **similarity-based searches** in a graph database. It allows us to find nodes that are semantically similar to a given input. This is particularly useful for matching entities that have similar descriptions or context, even if they don’t share exact keywords or attributes.
 
 In a vector index, each node can have a vector property that encodes its descriptive information. For example, an industry node could have an embedding (a vector) that represents the textual description of that industry. By creating a vector index on this property, the system can efficiently perform similarity searches, allowing us to query for other nodes that are semantically close to the given description.
 
-- **Example Query**:
-  The following Cypher query demonstrates the creation of a vector index for the `embedding` property on `Industry` nodes:
+We used the all-MiniLM-L6-v2 model by Microsoft - a compact and efficient transformer model designed for creating sentence embeddings.
+
+The following describes how the `embedding` property on `Industry` nodes was created.
+
+```python
+EMBEDDING_MODEL = SentenceTransformer("all-MiniLM-L6-v2")
+industry_desc_embed = EMBEDDING_MODEL.encode(industry['description'].to_numpy())
+industry['embedding'] = list(map(list, industry_desc_embed))
+```
+
+The following Cypher query demonstrates the creation of a vector index for the `embedding` property on `Industry` nodes:
 
 ```cypher
 CREATE VECTOR INDEX industry_description_index IF NOT EXISTS
@@ -109,6 +136,14 @@ ON i.embedding
 OPTIONS { indexConfig: {
     `vector.quantization.enabled`: false
 }}
+```
+
+The following Cypher query demonstrates how this full-text index can be used to retrieve the correct `Industry` Nodes:
+```cypher
+CALL db.index.vector.queryNodes('industry_description_index', 10, $embedding)
+    YIELD node AS i, score AS industry_score
+WHERE industry_score > 0.7
+RETURN i.gics AS gics;
 ```
 
 # Data Sources
