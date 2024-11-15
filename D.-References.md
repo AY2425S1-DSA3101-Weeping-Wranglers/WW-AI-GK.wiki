@@ -152,8 +152,7 @@ by [neo4j-labs](https://github.com/neo4j-labs)
 © 2024 Neo4j, Inc.
 
 ## Knowledge Graph Retrieval
-# References:
 
-1. [Graph based ChatBot with neo4j, GPT-4 & Streamlit](https://medium.com/@rahulsmtauti/graph-based-chatbot-with-neo4j-gpt-4-streamlit-7dcdb50fc54a)
-2. [NeoDash User Guide](https://neo4j.com/labs/neodash/2.1/user-guide/)
+1. [Graph based ChatBot with neo4j, GPT-4 & Streamlit](https://medium.com/@rahulsmtauti/graph-based-chatbot-with-neo4j-gpt-4-streamlit-7dcdb50fc54a) by [Rahulsmtauti](https://medium.com/@rahulsmtauti?source=post_page---byline--7dcdb50fc54a--------------------------------) 2023
+2. [NeoDash User Guide](https://neo4j.com/labs/neodash/2.1/user-guide/) by Neo4j Labs
 3. [Pyvis Documentation](https://pyvis.readthedocs.io/en/latest/)
