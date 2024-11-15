@@ -41,9 +41,15 @@ The query engine supports **Cypher**, Neo4j’s native query language, allowing 
    - Once connected, execute any Cypher queries to retrieve, update, or analyze graph data.
    - Common use cases include finding relationships between entities, aggregating data, and exploring paths.
 
-3. **Visualize with NeoDash**:
-   - NeoDash, a visualization tool for Neo4j data, can be connected to Aura for dashboard creation.
-   - NeoDash uses Cypher queries to display data in various formats, such as graphs and charts.
+3. **Connect to Neo4j NeoDash**:
+   - Use the `neo4j+s` protocol for encrypted, secure connections.
+   - Provide the Aura database’s URI, username, and password for authentication.
+   - On the left panel stated 'Dashboard', click create ("+") then "Import".
+   - Copy and paste the provided JSON ('dashboard.json') into the 'Import Dashboard' textbox. Hit "Import" to load.
+
+4. **Visualize with NeoDash**:
+   - NeoDash, a visualization tool for Neo4j data, can be connected to Aura for interactive dashboard creation.
+   - Once connected, put in new or execute any Cypher queries to visualize data in various formats, such as graphs and charts.
 
 ## Getting Started with the ChatGPT-Pyvis Chatbot App
 
