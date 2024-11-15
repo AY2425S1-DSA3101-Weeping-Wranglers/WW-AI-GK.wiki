@@ -10,7 +10,7 @@ by [simonw](https://github.com/simonw), Feb 7, 2023
 
 4. [**sqlite download page**](https://www.sqlite.org/download.html)
 
-### 10-K URL
+### SEC-10-K URL
 1. [**ADVANCED MICRO DEVICES INC**](https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm), 2024  
 1. [**ANALOG DEVICES INC**](https://www.sec.gov/Archives/edgar/data/6281/000000628123000203/adi-20231028.htm), 2023  
 1. [**APPLIED MATERIALS INC /DE**](https://www.sec.gov/Archives/edgar/data/6951/000000695123000041/amat-20231029.htm), 2023  
