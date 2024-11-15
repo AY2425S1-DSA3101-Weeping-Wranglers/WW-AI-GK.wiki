@@ -133,4 +133,20 @@ by [BDILL](https://www.kaggle.com/wbdill)
 14. [**GDP (current US$)**](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD)   
 © 2024 The World Bank Group, All Rights Reserved.
 
-15. 
+15. [**Political Stability and Absence of Violence/Terrorism: Estimate**](https://data.worldbank.org/indicator/PV.EST)   
+© 2024 The World Bank Group, All Rights Reserved.
+
+16. [**Discovering Patterns for Fact Checking in Knowledge Graphs**](https://dl.acm.org/doi/pdf/10.1145/3286488)   
+by PENG LIN, QI SONG, YINGHUI WU and JIAXING PI
+
+17. [**Neo4j Vector indexes**](https://neo4j.com/docs/cypher-manual/current/indexes/semantic-indexes/vector-indexes/#vector-index-providers)   
+© 2024 Neo4j, Inc.
+
+18. [**OpenAI Function Scaling**](https://platform.openai.com/docs/guides/function-calling)   
+by OpenAI
+
+19. [**NeoDash Labs - Neo4j Dashboard Builder**](https://github.com/neo4j-labs/neodash)   
+by [neo4j-labs](https://github.com/neo4j-labs)
+
+20. [**Neo4j Publishing**](https://neo4j.com/labs/neodash/2.4/user-guide/publishing/)   
+© 2024 Neo4j, Inc.
