@@ -40,7 +40,7 @@
 ---
 # Technical Note for Chatbot-pyvis
 
-## How to run:
+## Standalone Run:
 1. import into .env files these variable
 ```env
 NEO4J_URI= <URI to NEO4J db>
@@ -49,11 +49,11 @@ NEO4J_PASSWORD= <PASSWORD>
 
 OPENAI_KEY= <OPENAI_KEY>
 ```
-
-2. `docker build -t chatbot .` 
+2. add `COPY .env .env` in Dockerfile
+3. `docker build -t chatbot .` 
     > If error, check if docker deamon has been started.
-3. `docker run -d -p 8501:8501 --name chatbot-container chatbot`
-4. Access the chatbot at port 8501 of localhost: 'http://localhost:8501/'
+4. `docker run -d -p 8501:8501 --name chatbot-container chatbot`
+5. Access the chatbot at port 8501 of localhost: 'http://localhost:8501/'
 
 ## Customisation
 
