@@ -11,3 +11,9 @@ This step is about collecting sufficient data for our model and process the data
 The data we decided to use is [NASDAQ](https://www.nasdaq.com/). We use this because it is sufficiently large with a focus on big promising companies, so the data it includes is sufficient for us to achieve our goal. 
 
 To process the data, we need to extract the "useful" parts from the data and find a relation between these parts. First, we find the largest 40 companies from the NASDAQ dataset and only focus on those, because otherwise there will be too many data to consider(3000 companies). Second, we use entity extraction techniques to classify key entities and relationships within the texts, like what is "tesla", and what is the relation between "tesla" and "Elon Musk".
+
+## Third step
+### objective
+This step is about Named Entity Recognization.
+###
+At this stage, we tried three pre-trained NLP models: NLTK, Spacy and Diffbot. We choose Tesla's data as a test data, the aim is to find the important named entities like products, region, and relative company.
