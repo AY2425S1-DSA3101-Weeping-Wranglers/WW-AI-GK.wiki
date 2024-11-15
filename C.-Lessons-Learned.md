@@ -40,7 +40,7 @@ Documenting our processes, data workflows, and codebase helped team members unde
 We created a centralized repository for documentation, including API specifications, data schemas, and relationship definitions. Clear comments in our codebase helped team members quickly understand each function and module, improving collaboration and reducing time spent on troubleshooting.
 
 ## Final Thoughts
-This project underscored the importance of teamwork, flexibility, and meticulous planning in tackling complex technical challenges. Through, we were able to overcome challenges and deliver a successful project. Each step taught us valuable lessons on collaboration, technical problem-solving, and the critical role of user-focused design.
+This project underscored the importance of teamwork, flexibility, and meticulous planning in tackling complex technical challenges. Through continuous communication and iterative improvements, we were able to overcome challenges and deliver a successful project. Each step taught us valuable lessons on collaboration, technical problem-solving, and the critical role of user-focused design.
 
 The knowledge graph we created has significant practical benefits for companies and venture capital firms aiming to make informed investment decisions in analyzing NASDAQ-listed companies. By consolidating vast amounts of data into a structured and interactive format, our tool enables investors to quickly assess critical relationships, industry dynamics, and company performance. For instance, venture capital firms can use this graph to explore partnerships, industry involvement, competitive positioning, and regional operations, helping them to gauge potential market impact and identify strategic investment opportunities.
 
