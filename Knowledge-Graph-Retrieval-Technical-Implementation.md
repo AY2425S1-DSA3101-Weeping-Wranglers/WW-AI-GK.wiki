@@ -65,3 +65,8 @@ OPENAI_KEY= <OPENAI_KEY>
 1. Use langchain to implement LogicalAgent to fix limitaiton of not able to queries multiple level.
 2. Improve performance on large scale graph
 3. Add semantics queries.
+
+## Alternative Consideration:
+1. **Graphistry**: A third-party service that offers visually appealing and interactive graph visualizations. However, it is **very slow** on the free tier and **too heavy** to integrate seamlessly into a website, making it less suitable for lightweight or real-time applications.
+
+2. **NetworkX**: A Python library that allows graph visualization using **Matplotlib's pyplot**. While it provides basic graph-drawing capabilities, it is **not interactive**, and its visualizations often become **cluttered** when working with large or complex graphs, limiting its usability for intuitive exploration.
