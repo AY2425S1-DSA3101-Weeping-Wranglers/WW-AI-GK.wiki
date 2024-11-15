@@ -1,34 +1,3 @@
-# Reference
-## Knowledge graph construction
-1. [**Knowledge Graphs for RAG**](https://www.coursera.org/projects/knowledge-graphs-rag#details)   
-by [Andreas Kollegger](https://www.coursera.org/instructor/~156303938), 2024
-
-2. [**Building_Knowledge_Graphs_Practitioner's_Guide_OReilly_book**](https://github.com/user-attachments/files/17771912/Building_Knowledge_Graphs_Practitioner.s_Guide_OReilly_book.pdf)     
-by [Jesus Barrasa](https://www.oreilly.com/search/?q=author%3A%22Jesus%20Barrasa%22&rows=100), [Jim Webber](https://www.oreilly.com/search/?q=author%3A%22Jim%20Webber%22&rows=100)    
-Released June 2023  
-Publisher: O'Reilly Media, Inc.  
-ISBN: 9781098127
-
-3. [**Build an LLM RAG Chatbot With LangChain**](https://github.com/hfhoffman1144/langchain_neo4j_rag_app)    
-by [hfhoffman1144](https://github.com/hfhoffman1144), 2024
-
-4. [**Build a Question Answering application over a Graph Database**](https://python.langchain.com/docs/tutorials/graph/)    
-Copyright © 2024 LangChain, Inc.
-
-5. [**How to Build a Knowledge Graph with Neo4J and Transformers**](https://ubiai.tools/kg-2/)   
-by [UBIAI5](https://x.com/i/flow/login?redirect_after_login=%2FUBIAI5), Nov 21, 2021
-
-6. [**Graph Data Modeling Fundamentals**](https://graphacademy.neo4j.com/courses/modeling-fundamentals/)   
-© 2024 Neo4j, Inc.
-
-7. [**Neo4j Python Driver Manual**](https://neo4j.com/docs/python-manual/current/connect/)   
-© 2024 Neo4j, Inc.
-
-8. [**Industry vs. Sector: What's the Difference?**](https://www.investopedia.com/ask/answers/05/industrysector.asp)
-by [CHAD LANGAGER](https://www.investopedia.com/contributors/23/), June 17, 2024
-
-9. [**Industry vs. sector: importance, definitions and differences**](https://uk.indeed.com/career-advice/career-development/industry-vs-sector)   
-by [Indeed Editorial Team](https://uk.indeed.com/career-advice/about-us)
 ## Data extraction
 1. [**Create a document**](https://microsoft.github.io/genalog/doc_generation.html)     
 by Jianjie Liu and Amit Gupte, 2021
@@ -117,3 +86,34 @@ by [Amit](https://github.com/Amiset), 2021
 
 12. [**Graph Data Science Use Cases: Entity Resolution**](https://neo4j.com/blog/graph-data-science-use-cases-entity-resolution/#:~:text=A%20graph%20data%20model%20for%20entity)   
 by [Zach Blumenfeld and Jaimie Chung](https://neo4j.com/blog/contributor/zach-blumenfeld-and-jaimie-chung/), Feb 14, 2022
+
+## Knowledge graph construction
+1. [**Knowledge Graphs for RAG**](https://www.coursera.org/projects/knowledge-graphs-rag#details)   
+by [Andreas Kollegger](https://www.coursera.org/instructor/~156303938), 2024
+
+2. [**Building_Knowledge_Graphs_Practitioner's_Guide_OReilly_book**](https://github.com/user-attachments/files/17771912/Building_Knowledge_Graphs_Practitioner.s_Guide_OReilly_book.pdf)     
+by [Jesus Barrasa](https://www.oreilly.com/search/?q=author%3A%22Jesus%20Barrasa%22&rows=100), [Jim Webber](https://www.oreilly.com/search/?q=author%3A%22Jim%20Webber%22&rows=100)    
+Released June 2023  
+Publisher: O'Reilly Media, Inc.  
+ISBN: 9781098127
+
+3. [**Build an LLM RAG Chatbot With LangChain**](https://github.com/hfhoffman1144/langchain_neo4j_rag_app)    
+by [hfhoffman1144](https://github.com/hfhoffman1144), 2024
+
+4. [**Build a Question Answering application over a Graph Database**](https://python.langchain.com/docs/tutorials/graph/)    
+Copyright © 2024 LangChain, Inc.
+
+5. [**How to Build a Knowledge Graph with Neo4J and Transformers**](https://ubiai.tools/kg-2/)   
+by [UBIAI5](https://x.com/i/flow/login?redirect_after_login=%2FUBIAI5), Nov 21, 2021
+
+6. [**Graph Data Modeling Fundamentals**](https://graphacademy.neo4j.com/courses/modeling-fundamentals/)   
+© 2024 Neo4j, Inc.
+
+7. [**Neo4j Python Driver Manual**](https://neo4j.com/docs/python-manual/current/connect/)   
+© 2024 Neo4j, Inc.
+
+8. [**Industry vs. Sector: What's the Difference?**](https://www.investopedia.com/ask/answers/05/industrysector.asp)
+by [CHAD LANGAGER](https://www.investopedia.com/contributors/23/), June 17, 2024
+
+9. [**Industry vs. sector: importance, definitions and differences**](https://uk.indeed.com/career-advice/career-development/industry-vs-sector)   
+by [Indeed Editorial Team](https://uk.indeed.com/career-advice/about-us)
