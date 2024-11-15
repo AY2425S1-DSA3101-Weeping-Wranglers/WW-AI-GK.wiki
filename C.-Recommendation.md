@@ -17,3 +17,12 @@ Different methods give us different accuracy when extracting entities. We have e
 We also used entity resolution, which is to map different names of the same entity to a same name. For example, mapping "Apple" and "Apple Inc." to the company Apple. Entity resolution ensures data quality and accuracy within our system and makes our model more accurate.
 
 ## Third step
+### Objective
+Build a robust, scalable and consistent knowledge graph that can answer important business questions.
+### Details
+First, we design a graph data model representing the concepts and relationships and load the extracted entities and relations into a JSON schema to organize them in a structured format. Then we ensure that the node and relationship labels adhere strictly to the graph data model. Lastly, we ensure data integrity using schema constraints
+### Optional
+We ensured entity Disambiguation using semantic indexes. This allows the graph to recognize 
+
+
+
