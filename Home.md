@@ -30,7 +30,7 @@ To scale up our ER Extraction Pipeline, we can build a distributed processing ar
 We **batch our API requests** to minimize network overhead and maintain a **caching system** for frequently accessed nodes and queries.
 To achieve effective resource management, we **integrate our Spark API with YARN**, which dynamically allocates resources based on current workload demands. Data can also be **partitioned**, segmenting information by company, region, and industry to ensure balanced workload distribution.
 
-More information on our pipeline can be found in the Wiki articles on **ER Extraction, Entity Resolution,** and **Scaling up ER Extraction Processes**.
+More information on our pipeline can be found in the Wiki articles on **Entity and Relationship Extraction, Entity Resolution,** and **Scalability of ER Extraction**.
 
 ## Subtask 2: Knowledge Graph Construction and Verification
 Our task was to build a robust, scalable and consistent knowledge graph that can answer important business questions.
