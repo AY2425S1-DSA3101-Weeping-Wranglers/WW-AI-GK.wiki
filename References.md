@@ -18,6 +18,17 @@ Copyright © 2024 LangChain, Inc.
 5. [**How to Build a Knowledge Graph with Neo4J and Transformers**](https://ubiai.tools/kg-2/)   
 by [UBIAI5](https://x.com/i/flow/login?redirect_after_login=%2FUBIAI5), Nov 21, 2021
 
+6. [**Graph Data Modeling Fundamentals**](https://graphacademy.neo4j.com/courses/modeling-fundamentals/)   
+© 2024 Neo4j, Inc.
+
+7. [**Neo4j Python Driver Manual**](https://neo4j.com/docs/python-manual/current/connect/)   
+© 2024 Neo4j, Inc.
+
+8. [**Industry vs. Sector: What's the Difference?**](https://www.investopedia.com/ask/answers/05/industrysector.asp)
+by [CHAD LANGAGER](https://www.investopedia.com/contributors/23/), June 17, 2024
+
+9. [**Industry vs. sector: importance, definitions and differences**](https://uk.indeed.com/career-advice/career-development/industry-vs-sector)   
+by [Indeed Editorial Team](https://uk.indeed.com/career-advice/about-us)
 ## Data extraction
 1. [**Create a document**](https://microsoft.github.io/genalog/doc_generation.html)     
 by Jianjie Liu and Amit Gupte, 2021
