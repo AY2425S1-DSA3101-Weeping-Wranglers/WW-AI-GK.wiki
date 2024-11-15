@@ -14,4 +14,6 @@ To process the data, we need to extract the "useful" parts from the data and fin
 ### Optional
 Different methods give us different accuracy when extracting entities. We have explored different models like Spacy, NLTK and Diffbot API and find that Diffbot API is the most accurate in doing this task.
 
-We also used entity resolution, which is to map different names of the same entity to a same name. For example, mapping "Apple" and "Apple Inc." to the company Apple. Entity resolution ensures 
+We also used entity resolution, which is to map different names of the same entity to a same name. For example, mapping "Apple" and "Apple Inc." to the company Apple. Entity resolution ensures data quality and accuracy within our system and makes our model more accurate.
+
+## Third step
