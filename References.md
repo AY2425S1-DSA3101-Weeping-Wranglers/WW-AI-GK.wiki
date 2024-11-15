@@ -112,8 +112,25 @@ by [UBIAI5](https://x.com/i/flow/login?redirect_after_login=%2FUBIAI5), Nov 21, 
 7. [**Neo4j Python Driver Manual**](https://neo4j.com/docs/python-manual/current/connect/)   
 © 2024 Neo4j, Inc.
 
-8. [**Industry vs. Sector: What's the Difference?**](https://www.investopedia.com/ask/answers/05/industrysector.asp)
+8. [**Industry vs. Sector: What's the Difference?**](https://www.investopedia.com/ask/answers/05/industrysector.asp)   
 by [CHAD LANGAGER](https://www.investopedia.com/contributors/23/), June 17, 2024
 
 9. [**Industry vs. sector: importance, definitions and differences**](https://uk.indeed.com/career-advice/career-development/industry-vs-sector)   
 by [Indeed Editorial Team](https://uk.indeed.com/career-advice/about-us)
+
+10. [**FinKG: A Core Financial Knowledge Graph for Financial Analysis**](https://ieeexplore.ieee.org/document/10066552)   
+by [Natthawut Kertkeidkachorn](https://ieeexplore.ieee.org/author/38467984500); [Rungsiman Nararatwong](https://ieeexplore.ieee.org/author/38580343400); [Ziwei Xu](https://ieeexplore.ieee.org/author/37089767323); [Ryutaro Ichise](https://ieeexplore.ieee.org/author/37395004200), March 20, 2023
+
+11. [**Standard country or area codes for statistical use (M49)**](https://unstats.un.org/unsd/methodology/m49/overview/)   
+[© 2024 United Nations](http://www.un.org/en/aboutun/copyright/)
+
+12. [**country aliases-List of alternative country names**](https://www.kaggle.com/datasets/wbdill/country-aliaseslist-of-alternative-country-names)  
+by [BDILL](https://www.kaggle.com/wbdill)
+
+13. [**Population, total**](https://data.worldbank.org/indicator/SP.POP.TOTL)   
+© 2024 The World Bank Group, All Rights Reserved.
+
+14. [**GDP (current US$)**](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD)   
+© 2024 The World Bank Group, All Rights Reserved.
+
+15. 
